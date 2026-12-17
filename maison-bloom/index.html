@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON BLOOM — Luxury Online Flower Boutique</title>
+  <meta name="description" content="Maison Bloom is a luxury online flower boutique crafting bespoke floral bouquets, hatboxes, and seasonal arrangements. Where Every Bloom Tells a Story." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Editorial Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Boutique announcement">
+    <div class="container announcement-inner">
+      <span>Complimentary Atelier Delivery across India on Orders Above ₹3,500</span>
+      <span class="announcement-divider" aria-hidden="true">·</span>
+      <span class="demo-pill">Frontend Demo Mode</span>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Mobile Menu Toggle -->
+      <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#/" class="brand-logo" aria-label="Maison Bloom Home">
+        <svg class="brand-crest" width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#34483B" stroke-width="1.2" />
+          <path d="M20 9C22.5 13 22.5 17 20 20C17.5 17 17.5 13 20 9Z" fill="#F6DDE2" stroke="#34483B" stroke-width="1.1" />
+          <path d="M20 20C24 17.5 28 17.5 31 20C28 22.5 24 22.5 20 20Z" fill="#F6DDE2" stroke="#34483B" stroke-width="1.1" />
+          <path d="M20 20C16 17.5 12 17.5 9 20C12 22.5 16 22.5 20 20Z" fill="#F6DDE2" stroke="#34483B" stroke-width="1.1" />
+          <path d="M20 20V31" stroke="#34483B" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M20 26C22.5 24.5 25 25 26 27C23.5 28 21.5 27.5 20 26Z" fill="#A8B5A0" stroke="#34483B" stroke-width="1" />
+          <path d="M20 24C17.5 22.5 15 23 14 25C16.5 26 18.5 25.5 20 24Z" fill="#A8B5A0" stroke="#34483B" stroke-width="1" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">MAISON BLOOM</span>
+          <span class="brand-tagline">Floral Atelier</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#/" class="nav-link" data-route="/">Home</a>
+        <a href="#/shop" class="nav-link" data-route="/shop">Shop</a>
+        <a href="#/categories" class="nav-link" data-route="/categories">Categories</a>
+        <a href="#/about" class="nav-link" data-route="/about">About Us</a>
+        <a href="#/contact" class="nav-link" data-route="/contact">Contact</a>
+      </nav>
+
+      <!-- Header Utility Actions -->
+      <div class="header-actions">
+        <!-- Expandable Search -->
+        <div class="header-search-wrap" id="header-search-wrap">
+          <button type="button" class="icon-btn" id="search-toggle-btn" aria-label="Search flowers" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="20.5" y1="20.5" x2="16.5" y2="16.5"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Account / Login -->
+        <div class="account-menu-wrap" id="account-menu-wrap">
+          <button type="button" class="icon-btn account-trigger" id="account-trigger-btn" aria-label="Account and Login" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span class="account-label" id="header-account-label">Sign In</span>
+          </button>
+          <div class="account-dropdown" id="account-dropdown" hidden></div>
+        </div>
+
+        <!-- Wishlist Icon with Live Count -->
+        <a href="#/wishlist" class="icon-btn badge-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="count-badge" id="wishlist-count-badge" aria-live="polite">0</span>
+        </a>
+
+        <!-- Shopping Cart Icon with Live Count -->
+        <button type="button" class="icon-btn badge-btn" id="cart-drawer-trigger" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="count-badge" id="cart-count-badge" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Dropdown Panel -->
+    <div class="search-overlay-bar" id="search-overlay-bar" hidden>
+      <div class="container search-bar-inner">
+        <form id="header-search-form" class="header-search-form" role="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="20.5" y1="20.5" x2="16.5" y2="16.5"></line>
+          </svg>
+          <input type="search" id="header-search-input" placeholder="Search roses, peonies, orchids, birthday bouquets..." autocomplete="off" aria-label="Search flower catalogue" />
+          <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          <button type="button" class="icon-btn" id="search-close-btn" aria-label="Close search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </form>
+        <div class="search-quick-results" id="search-quick-results"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden>
+    <div class="drawer-header">
+      <span class="brand-name">MAISON BLOOM</span>
+      <button type="button" class="icon-btn" id="mobile-nav-close" aria-label="Close navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#/" class="mobile-nav-link">Home</a>
+      <a href="#/shop" class="mobile-nav-link">Shop All Blooms</a>
+      <a href="#/categories" class="mobile-nav-link">Categories</a>
+      <a href="#/about" class="mobile-nav-link">About Us</a>
+      <a href="#/contact" class="mobile-nav-link">Contact</a>
+      <hr class="nav-divider" />
+      <a href="#/wishlist" class="mobile-nav-link">Wishlist</a>
+      <a href="#/cart" class="mobile-nav-link">Shopping Bag</a>
+      <a href="#/orders" class="mobile-nav-link">Order History</a>
+      <div id="mobile-auth-slot"></div>
+    </nav>
+  </aside>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag" hidden>
+    <div class="drawer-header">
+      <div>
+        <h2 class="drawer-title">Your Floral Bag</h2>
+        <p class="drawer-subtitle" id="cart-drawer-count-label">0 items</p>
+      </div>
+      <button type="button" class="icon-btn" id="cart-drawer-close" aria-label="Close shopping bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-drawer-body" id="cart-drawer-body"></div>
+    <div class="cart-drawer-footer" id="cart-drawer-footer"></div>
+  </aside>
+
+  <!-- Main Dynamic Application Content -->
+  <main id="main-content" tabindex="-1"></main>
+
+  <!-- Premium Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#/" class="brand-logo footer-logo">
+          <svg class="brand-crest" width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#FFF9F2" stroke-width="1.2" />
+            <path d="M20 9C22.5 13 22.5 17 20 20C17.5 17 17.5 13 20 9Z" fill="#F6DDE2" stroke="#FFF9F2" stroke-width="1" />
+            <path d="M20 20C24 17.5 28 17.5 31 20C28 22.5 24 22.5 20 20Z" fill="#F6DDE2" stroke="#FFF9F2" stroke-width="1" />
+            <path d="M20 20C16 17.5 12 17.5 9 20C12 22.5 16 22.5 20 20Z" fill="#F6DDE2" stroke="#FFF9F2" stroke-width="1" />
+            <path d="M20 20V31" stroke="#FFF9F2" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name footer-brand-name">MAISON BLOOM</span>
+            <span class="brand-tagline footer-brand-tagline">Luxury Floral Atelier</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Curating heirloom roses, sculptural orchids, and bespoke Parisian-inspired floral arrangements for life's cherished milestones.
+        </p>
+        <p class="footer-demo-note">
+          <strong>Frontend Demo Notice:</strong> This store runs locally in your browser using <code>localStorage</code> for accounts, cart, wishlist, and simulated orders. Payments and authentication are for demonstration only.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Boutique</h3>
+        <ul class="footer-links">
+          <li><a href="#/">Home</a></li>
+          <li><a href="#/shop">Shop All Flowers</a></li>
+          <li><a href="#/categories">Collections &amp; Categories</a></li>
+          <li><a href="#/about">Our Story</a></li>
+          <li><a href="#/contact">Contact Concierge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Client Care</h3>
+        <ul class="footer-links">
+          <li><a href="#/login">Sign In / Register</a></li>
+          <li><a href="#/wishlist">Saved Wishlist</a></li>
+          <li><a href="#/cart">Shopping Bag</a></li>
+          <li><a href="#/checkout">Express Checkout</a></li>
+          <li><a href="#/orders">Order History</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Atelier Concierge (Demo)</h3>
+        <ul class="footer-contact-list">
+          <li>Email: <a href="mailto:concierge@maisonbloom.demo">concierge@maisonbloom.demo</a></li>
+          <li>Phone: +91 22 4000 0199 (Demo)</li>
+          <li>Hours: Mon–Sun, 8:00 AM – 9:00 PM IST</li>
+          <li>Studio: 14 Pavilion Lane, Kala Ghoda, Mumbai (Demo Address)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 MAISON BLOOM. All rights reserved (Frontend Demo).</span>
+        <span>Crafted with editorial care · Prices in INR (₹)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (deferred, classic order-safe modules) -->
+  <script defer src="js/fallbacks.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/components.js"></script>
+  <script defer src="js/pages.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
